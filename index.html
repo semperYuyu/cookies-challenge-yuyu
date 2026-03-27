@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input id="user" type="text" placeholder="enter user here" />
+    <button id="GET">set cooki</button>
+    <button><a href="http://localhost:1256/hello">get greeted !</a></button>
+    <script>
+      let input = document.querySelector("#user");
+      let button = document.querySelector("#GET");
+
+      console.log(input, button);
+      button.addEventListener("click", () => {
+        let text = input.value;
+        fetch("http://localhost:1256/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ user: text }),
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "cookies-challenge-yuyu",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "clear && node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/semperYuyu/cookies-challenge-yuyu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/semperYuyu/cookies-challenge-yuyu/issues"
+  },
+  "homepage": "https://github.com/semperYuyu/cookies-challenge-yuyu#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1"
+  }
+}
